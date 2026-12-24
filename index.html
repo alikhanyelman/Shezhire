@@ -1,91 +1,103 @@
-<!DOCTYPE html>
-<html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Шежіре</title>
+<!DOCTYPE html><html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Шежіре</title>
 <style>
-:root{--b:#fff;--t:#222;--l:#cfcfcf;--a:#2a7d5f;--g:#f4f1ea}
-@media(prefers-color-scheme:dark){:root{--b:#2a2a2a;--t:#eee;--l:#555;--a:#5cc9a0;--g:#1b1b1b}}
-body{margin:0;font:15px system-ui,sans-serif;background:var(--g);color:var(--t)}
-header{display:flex;gap:6px;align-items:center;padding:8px 10px;background:var(--b);border-bottom:1px solid var(--l);flex-wrap:wrap}
-h1{font-size:18px;margin:0;flex:1;user-select:none}
-button,input,textarea{font:inherit;color:inherit;background:var(--b);border:1px solid var(--l);border-radius:6px;padding:5px 9px}
-button{cursor:pointer}.ad{display:none}.a .ad{display:inline}
-#w{overflow:auto;height:calc(100vh - 52px)}#c{position:relative}
-.n{position:absolute;box-sizing:border-box;width:170px;height:38px;padding:3px 8px;background:var(--b);border:1.5px solid var(--l);border-radius:8px;font-size:13px;line-height:1.15;overflow:hidden;cursor:pointer;display:flex;align-items:center;gap:6px}
-.n:hover{border-color:var(--a)}.n img{width:28px;height:28px;border-radius:50%;object-fit:cover}.n small{display:block;opacity:.6}
-svg{position:absolute;left:0;top:0;pointer-events:none}
-#m{position:fixed;inset:0;background:#0008;display:none;z-index:9;align-items:center;justify-content:center}
-#m>div{background:var(--b);width:min(560px,94vw);max-height:90vh;overflow:auto;border-radius:12px;padding:16px;position:relative}
-.x{position:absolute;right:10px;top:10px}.pt{width:110px;height:110px;border-radius:12px;object-fit:cover;float:right;margin:0 36px 8px 8px}
-h2{margin:0 0 4px}h4{margin:14px 0 2px;color:var(--a)}p{margin:0}
-.g img{width:30%;margin:1%;border-radius:6px;cursor:pointer}.g img.big{width:100%}
-.c{display:inline-block;margin:3px 4px 0 0;padding:3px 9px;border:1px solid var(--l);border-radius:14px;cursor:pointer}
-label{display:block;margin-top:8px;font-size:13px}label input:not([type=file]),textarea{width:100%;box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}button{touch-action:manipulation}
-#w{height:calc(100vh - 52px);height:calc(100dvh - 52px);-webkit-overflow-scrolling:touch}
-#o{display:none;padding:8px 10px 40px;max-width:700px;margin:auto}.mob #o{display:block}.mob #w,.mob .zb{display:none}
-.r{display:flex;align-items:center;gap:8px;padding:9px 8px;background:var(--b);border:1px solid var(--l);border-radius:10px;margin:5px 0}
-.r b{flex:1;font-weight:500;cursor:pointer}.r small{opacity:.6;font-weight:400}.r .t{width:36px;height:36px;padding:0;flex:none}
-.r img{width:38px;height:38px;border-radius:50%;object-fit:cover}.kids{margin-left:16px;border-left:2px solid var(--l);padding-left:6px}
-input,textarea,button{font-size:16px}
-@media(max-width:700px){#m{align-items:flex-end}#m>div{width:100%;max-height:92vh;max-height:92dvh;border-radius:16px 16px 0 0;padding:16px 16px calc(24px + env(safe-area-inset-bottom))}.x{width:42px;height:42px}header{padding-top:max(8px,env(safe-area-inset-top))}button{min-height:40px}.c{padding:9px 13px}.g img{width:47%}}
+:root{--b:#fff;--t:#222;--l:#cfcfcf;--a:#2a7d5f;--g:#f4f1ea;--e:#8a8a8a}
+@media(prefers-color-scheme:dark){:root{--b:#2a2a2a;--t:#eee;--l:#555;--a:#5cc9a0;--g:#1b1b1b;--e:#9a9a9a}}
+*{-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden}
+body{height:100dvh;font:15px system-ui,-apple-system,sans-serif;background:var(--g);color:var(--t);display:flex;flex-direction:column;-webkit-text-size-adjust:100%}
+header{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:8px 10px;padding-top:max(8px,env(safe-area-inset-top));padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right));background:var(--b);border-bottom:1px solid var(--l)}
+h1{font-size:18px;margin:0;flex:1;user-select:none;-webkit-user-select:none;touch-action:manipulation;cursor:pointer}
+button,input,textarea,.bt{font:inherit;font-size:16px;color:inherit;background:var(--b);border:1px solid var(--l);border-radius:8px;padding:6px 10px;min-height:38px;box-sizing:border-box;touch-action:manipulation}
+button,.bt{cursor:pointer;display:inline-block}#q{width:110px}
+.ad{display:none;gap:6px;flex-wrap:wrap}.a .ad{display:inline-flex}
+#w{flex:1;min-height:0;overflow:auto;position:relative;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch}
+#s{position:relative}#c{position:absolute;left:0;top:0;transform-origin:0 0}svg{position:absolute;left:0;top:0;color:var(--e);pointer-events:none}
+.n{position:absolute;box-sizing:border-box;display:flex;align-items:center;gap:6px;padding:3px 8px;background:var(--b);border:1.5px solid var(--l);border-radius:9px;font-size:13px;line-height:1.15;overflow:hidden;cursor:pointer;user-select:none;-webkit-user-select:none}
+.n:hover,.n.f{border-color:var(--a)}.n.f{outline:3px solid var(--a)}.n img{width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none}.n small{display:block;opacity:.6}
+#m{position:fixed;inset:0;background:#0009;display:none;z-index:9;align-items:center;justify-content:center}
+#p{background:var(--b);width:min(580px,94vw);max-height:90vh;max-height:90dvh;overflow:auto;border-radius:14px;padding:16px;position:relative;-webkit-overflow-scrolling:touch}
+@media(max-width:700px){#m{align-items:flex-end}#p{width:100%;max-height:92vh;max-height:92dvh;border-radius:16px 16px 0 0;padding-bottom:calc(28px + env(safe-area-inset-bottom))}}
+.x{position:sticky;top:0;float:right;z-index:2;width:42px;padding:0}
+.hd{display:flex;gap:12px;align-items:center}.hd>img{width:96px;height:96px;border-radius:14px;object-fit:cover;flex:none;cursor:pointer}
+h2{margin:0 0 2px}h3{margin:0 0 4px}h4{margin:14px 0 3px;color:var(--a)}p{margin:0}.mu{opacity:.7}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:6px;margin-bottom:6px}.gl img,.th img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block;cursor:pointer}
+.th{position:relative;width:100px}.gl .th{width:auto}.th b{position:absolute;right:3px;top:3px;background:#000b;color:#fff;border-radius:50%;width:26px;height:26px;text-align:center;line-height:26px;cursor:pointer}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;align-items:center}.row.t{margin-top:0}
+.c{display:inline-block;margin:4px 4px 0 0;padding:8px 13px;border:1px solid var(--l);border-radius:18px;cursor:pointer}
+.fl{display:block;margin-top:8px;font-size:13px}.fl input,.fl textarea{width:100%;margin-top:2px}
+#lb{position:fixed;inset:0;background:#000d;display:none;z-index:20;align-items:center;justify-content:center}#lb img{max-width:96vw;max-height:92dvh;border-radius:6px}
 </style></head><body>
-<header><h1>Шежіре</h1><input id="q" placeholder="Іздеу" size="9"><button class="zb" onclick="zm(-.15)">−</button><button class="zb" onclick="zm(.15)">+</button><button onclick="vw()">☰ / 🌳</button>
-<span class="ad"><button onclick="add('')">+ Адам</button> <button onclick="dl()">⬇ Файл</button> <button onclick="gh()">GitHub</button></span></header>
-<div id="w"><div id="c"></div></div><div id="o"></div><div id="m"><div></div></div>
-<script id="d" type="application/json">{"title":"Шежіре","t":1798072114500,"people":[{"id":"p968fea","n":"Бахтияр","y":"2005 т.ж.","p":"p1749ef"},{"id":"pec9737","n":"Алдияр","y":"2006 т.ж.","p":"p1749ef"},{"id":"p1749ef","n":"Мейірғали","y":"1973 т.ж.","p":"p5a3e38","k":"#a882ff"},{"id":"p08e8be","n":"Әли","y":"2014 т.ж.","p":"p1749ef"},{"id":"pa9f5e5","n":"Данияр","y":"2003 т.ж.","p":"pb8d163"},{"id":"pb8d163","n":"Мейірхан","y":"1977 т.ж.","p":"p5a3e38","k":"#a882ff"},{"id":"p5a3e38","n":"Бектемір","y":"1948 т.ж.","p":"pcad635","k":"#53dfdd"},{"id":"p4ed3d2","n":"Мәди","p":"pb8d163"},{"id":"p9c3d95","n":"Болатбек","y":"2005 т.ж.","p":"p5a3e38","k":"#a882ff"},{"id":"p3631e5","n":"Мейржан","y":"2008 т.ж.","p":"p4e3b57"},{"id":"p95865b","n":"Ерхан","y":"1979 т.ж.","p":"p55d160","k":"#e9973f"},{"id":"p5d59ba","n":"Ерұлан","y":"2010 т.ж.","p":"p95865b"},{"id":"p67ea90","n":"Досжан","y":"2020 т.ж.","p":"p4e3b57"},{"id":"pcad635","n":"Төлеумұханбет (Шәңке)","y":"1908–1978","p":"pd09f28","k":"#44cf6e"},{"id":"p4e3b57","n":"Дархан","y":"1981 т.ж.","p":"p55d160","k":"#e9973f"},{"id":"p622ba3","n":"Досхан","y":"2020 т.ж.","p":"p4e3b57"},{"id":"p55d160","n":"Мереке","y":"1951–2019","p":"pcad635","k":"#53dfdd"},{"id":"p33272e","n":"Асылхан","y":"1982 т.ж.","p":"p55d160","k":"#e0de71"},{"id":"p96d5b2","n":"Ержан","y":"2010 т.ж.","p":"p33272e"},{"id":"p8bbb46","n":"Азиз","y":"2019 т.ж.","p":"p33272e"},{"id":"p910a3e","n":"Муслим","p":"p434c2a","y":"2019 т.ж.","pl":"","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"p4ceaad","n":"Есімбет","p":"pb53b27","s":"Ұлы борсық өңіріне көшіп келеді. Аймақта ұста тапшы болып, бабаларымызды сұраныспен шақыртқан, ата-бабамыз ұста болып келеді."},{"id":"pd09f28","n":"Құлымбет","p":"p4ceaad"},{"id":"p434c2a","n":"Жұмахан","y":"1987 т.ж.","p":"p55d160","k":"#e0de71"},{"id":"p852fc9","n":"Сермұханбет","p":"pd09f28","s":"Соғыста қайтыс болды.","k":"#44cf6e"},{"id":"pc4854e","n":"Әлинұр","y":"2024 т.ж.","p":"p33272e"},{"id":"p2e3aa1","n":"Мансұр","p":"p434c2a"},{"id":"p810e26","n":"Тауасар","p":"pa3ec72","s":"Арал өңіріне қоныс аударып келеді. Аймақта ұста тапшы болып, бабаларымызды сұраныспен шақыртқан, ата-бабамыз ұста болып келеді.","k":"#4dff00"},{"id":"pb53b27","n":"Құлбала","p":"p810e26","s":"Қазалы өңірінде тұрған."},{"id":"p252ae5","n":"Сәдібек","y":"1958 т.ж.","p":"p2a4024","k":"#a882ff"},{"id":"p864113","n":"Тәжімбет","p":"pb53b27"},{"id":"pf28967","n":"Батырхан","y":"1986 т.ж.","p":"p1421e6","k":"#fb464c"},{"id":"pece702","n":"Бекхан","y":"2012 т.ж.","p":"pf28967","pl":"Қызылорда қаласы","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"pa3ec72","n":"Баубек","p":"p99884b"},{"id":"p99884b","n":"Қылышбек батыр","p":"p7261f7","s":"Қабанбай бастаған әскерде соғысқан деген болжам бар (расталмаған)."},{"id":"p7261f7","n":"Мүйтен","p":"pca50b8"},{"id":"pca50b8","n":"Қарақалпақ","p":""},{"id":"p1421e6","n":"Сайлаубек","y":"1962 т.ж.","p":"p2a4024","k":"#a882ff"},{"id":"p2a4024","n":"Елмұхамбет (Елман)","y":"1917–1970","p":"pd09f28","k":"#44cf6e"},{"id":"p4646a3","n":"Бауыржан","y":"1988–2017","p":"p1421e6","k":"#fe0101"},{"id":"p2603a1","n":"Бекжан","y":"2013 т.ж.","p":"p4646a3","pl":"Ақтөбе қаласы","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"pf40f22","n":"Таңатар","p":"pa3ec72","s":"Қазалы өңірінде жерленген."},{"id":"p288a88","n":"Алихан","y":"1996 т.ж.","p":"p1421e6","k":"#fb464c","pl":"Шалқар қаласы","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"pbae933","n":"Хақназар","y":"2024 т.ж.","p":"p288a88","pl":"Ақтау қаласы","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"pb854b3","n":"Кәдірбек","y":"1965–2013","p":"p2a4024","k":"#a882ff"}]}</script>
+<header><h1>Шежіре</h1><input id="q" placeholder="Іздеу"><button onclick="sz(z-.15)">−</button><button onclick="sz(z+.15)">+</button><button onclick="fit()">⤢</button>
+<span class="ad"><button onclick="add('')">+ Адам</button><button onclick="dl()">⬇ Файл</button><button onclick="gh()">GitHub</button></span></header>
+<div id="w"><div id="s"><div id="c"></div></div></div><div id="m"><div id="p"></div></div><div id="lb" onclick="this.style.display='none'"><img alt=""></div>
+<script id="d" type="application/json">{"title":"Шежіре","t":1798072528494,"people":[{"id":"p968fea","n":"Бахтияр","y":"2005 т.ж.","p":"p1749ef"},{"id":"pec9737","n":"Алдияр","y":"2006 т.ж.","p":"p1749ef"},{"id":"p1749ef","n":"Мейірғали","y":"1973 т.ж.","p":"p5a3e38","k":"#a882ff"},{"id":"p08e8be","n":"Әли","y":"2014 т.ж.","p":"p1749ef"},{"id":"pa9f5e5","n":"Данияр","y":"2003 т.ж.","p":"pb8d163"},{"id":"pb8d163","n":"Мейірхан","y":"1977 т.ж.","p":"p5a3e38","k":"#a882ff"},{"id":"p5a3e38","n":"Бектемір","y":"1948 т.ж.","p":"pcad635","k":"#53dfdd"},{"id":"p4ed3d2","n":"Мәди","p":"pb8d163"},{"id":"p9c3d95","n":"Болатбек","y":"2005 т.ж.","p":"p5a3e38","k":"#a882ff"},{"id":"p3631e5","n":"Мейржан","y":"2008 т.ж.","p":"p4e3b57"},{"id":"p95865b","n":"Ерхан","y":"1979 т.ж.","p":"p55d160","k":"#e9973f"},{"id":"p5d59ba","n":"Ерұлан","y":"2010 т.ж.","p":"p95865b"},{"id":"p67ea90","n":"Досжан","y":"2020 т.ж.","p":"p4e3b57"},{"id":"pcad635","n":"Төлеумұханбет (Шәңке)","y":"1908–1978","p":"pd09f28","k":"#44cf6e"},{"id":"p4e3b57","n":"Дархан","y":"1981 т.ж.","p":"p55d160","k":"#e9973f"},{"id":"p622ba3","n":"Досхан","y":"2020 т.ж.","p":"p4e3b57"},{"id":"p55d160","n":"Мереке","y":"1951–2019","p":"pcad635","k":"#53dfdd"},{"id":"p33272e","n":"Асылхан","y":"1982 т.ж.","p":"p55d160","k":"#e0de71"},{"id":"p96d5b2","n":"Ержан","y":"2010 т.ж.","p":"p33272e"},{"id":"p8bbb46","n":"Азиз","y":"2019 т.ж.","p":"p33272e"},{"id":"p910a3e","n":"Муслим","p":"p434c2a","y":"2019 т.ж.","pl":"","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"p4ceaad","n":"Есімбет","p":"pb53b27","s":"Ұлы борсық өңіріне көшіп келеді. Аймақта ұста тапшы болып, бабаларымызды сұраныспен шақыртқан, ата-бабамыз ұста болып келеді."},{"id":"pd09f28","n":"Құлымбет","p":"p4ceaad"},{"id":"p434c2a","n":"Жұмахан","y":"1987 т.ж.","p":"p55d160","k":"#e0de71"},{"id":"p852fc9","n":"Сермұханбет","p":"pd09f28","s":"Соғыста қайтыс болды.","k":"#44cf6e"},{"id":"pc4854e","n":"Әлинұр","y":"2024 т.ж.","p":"p33272e"},{"id":"p2e3aa1","n":"Мансұр","p":"p434c2a"},{"id":"p810e26","n":"Тауасар","p":"pa3ec72","s":"Арал өңіріне қоныс аударып келеді. Аймақта ұста тапшы болып, бабаларымызды сұраныспен шақыртқан, ата-бабамыз ұста болып келеді.","k":"#4dff00"},{"id":"pb53b27","n":"Құлбала","p":"p810e26","s":"Қазалы өңірінде тұрған."},{"id":"p252ae5","n":"Сәдібек","y":"1958 т.ж.","p":"p2a4024","k":"#a882ff"},{"id":"p864113","n":"Тәжімбет","p":"pb53b27"},{"id":"pf28967","n":"Батырхан","y":"1986 т.ж.","p":"p1421e6","k":"#fb464c"},{"id":"pece702","n":"Бекхан","y":"2012 т.ж.","p":"pf28967","pl":"Қызылорда қаласы","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"pa3ec72","n":"Баубек","p":"p99884b"},{"id":"p99884b","n":"Қылышбек батыр","p":"p7261f7","s":"Қабанбай бастаған әскерде соғысқан деген болжам бар (расталмаған)."},{"id":"p7261f7","n":"Мүйтен","p":"pca50b8"},{"id":"pca50b8","n":"Қарақалпақ","p":""},{"id":"p1421e6","n":"Сайлаубек","y":"1962 т.ж.","p":"p2a4024","k":"#a882ff"},{"id":"p2a4024","n":"Елмұхамбет (Елман)","y":"1917–1970","p":"pd09f28","k":"#44cf6e"},{"id":"p4646a3","n":"Бауыржан","y":"1988–2017","p":"p1421e6","k":"#fe0101"},{"id":"p2603a1","n":"Бекжан","y":"2013 т.ж.","p":"p4646a3","pl":"Ақтөбе қаласы","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"pf40f22","n":"Таңатар","p":"pa3ec72","s":"Қазалы өңірінде жерленген."},{"id":"p288a88","n":"Алихан","y":"1996 т.ж.","p":"p1421e6","k":"#fb464c","pl":"Шалқар қаласы","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"pbae933","n":"Хақназар","y":"2024 т.ж.","p":"p288a88","pl":"Ақтау қаласы","s":"","w":"","b":"","st":"","sy":"","l":""},{"id":"pb854b3","n":"Кәдірбек","y":"1965–2013","p":"p2a4024","k":"#a882ff"}]}</script>
 <script>
-const SRC='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
-let D=JSON.parse(document.getElementById('d').textContent),adm=location.hash=='#admin',z=1,cur,tp=0;
-try{const l=JSON.parse(localStorage.sh);if(l.t>D.t)D=l}catch(e){}
-const $=s=>document.querySelector(s),P=i=>D.people.find(p=>p.id==i),K=i=>D.people.filter(p=>p.p==i),
-esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-document.body.classList.toggle('a',adm);$('h1').textContent=D.title;
-$('h1').onclick=()=>{if(++tp>=5){tp=0;adm=!adm;document.body.classList.toggle('a',adm)}};
-function zm(d){z=Math.max(.4,Math.min(1.6,z+d));$('#c').style.zoom=z}
-function lay(){const pos={};let y=0;const go=(p,d)=>{const k=K(p.id);if(!k.length)pos[p.id]=[d,y++];else{k.forEach(c=>go(c,d+1));pos[p.id]=[d,(pos[k[0].id][1]+pos[k[k.length-1].id][1])/2]}};
-D.people.filter(p=>!P(p.p)).forEach(r=>go(r,0));return pos}
-function draw(){const pos=lay(),v=Object.values(pos),W=Math.max(...v.map(a=>a[0]))*210+230,H=Math.max(...v.map(a=>a[1]))*52+80;let s=`<svg width="${W}" height="${H}">`,h='';
-D.people.forEach(p=>{const[a,b]=pos[p.id],x=a*210+20,y=b*52+20;
-if(pos[p.p]){const[q,r]=pos[p.p],x0=q*210+190,y0=r*52+39,y1=y+19;s+=`<path d="M${x0} ${y0}C${x0+20} ${y0} ${x-20} ${y1} ${x} ${y1}" fill="none" stroke="#999" stroke-width="1.5"/>`}
-h+=`<div class="n" style="left:${x}px;top:${y}px;${p.k?'border-left:5px solid '+p.k:''}" onclick="show('${p.id}')">${p.ph?`<img src="${p.ph}">`:''}<span>${esc(p.n)}<small>${esc(p.y)}</small></span></div>`});
-$('#c').innerHTML=s+'</svg>'+h;$('#c').style.width=W+'px';$('#c').style.height=H+'px';$('#o').innerHTML=ol('')}
+const SRC='<!DOCTYPE html>\n'+document.documentElement.outerHTML,NW=190,NH=44,DX=250,DY=58;
+const $=s=>document.querySelector(s),esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
+ls=k=>{try{return localStorage[k]}catch(e){}};
+let D=JSON.parse($('#d').textContent),T0=D.t,adm=location.hash=='#admin'||ls('adm')=='1',z=innerWidth<700?.9:1,cur,E,PS={},W=0,H=0,tp=0,tt=0,Q=Promise.resolve();
+try{const l=JSON.parse(ls('sh'));if(l&&l.t>D.t&&l.people)D=l}catch(e){}
+const P=i=>D.people.find(p=>p.id==i),K=i=>D.people.filter(p=>p.p==i);
+function sync(){document.body.classList.toggle('a',adm);try{localStorage.adm=adm?1:''}catch(e){}}
+$('h1').onclick=()=>{const n=Date.now();tp=n-tt<1500?tp+1:1;tt=n;if(tp>=3){tp=0;adm=!adm;sync()}};
+function lay(){PS={};let y=0;const go=(p,d)=>{const k=K(p.id);if(!k.length)PS[p.id]=[d,y++];else{k.forEach(c=>go(c,d+1));PS[p.id]=[d,(PS[k[0].id][1]+PS[k[k.length-1].id][1])/2]}};D.people.filter(p=>!P(p.p)).forEach(r=>go(r,0))}
+function zp(){$('#s').style.width=W*z+'px';$('#s').style.height=H*z+'px';$('#c').style.transform=`scale(${z})`}
+function sz(nz,cx,cy){const w=$('#w'),r=w.getBoundingClientRect();nz=Math.max(.3,Math.min(1.6,nz));cx=cx==null?r.left+r.width/2:cx;cy=cy==null?r.top+r.height/2:cy;
+const px=(w.scrollLeft+cx-r.left)/z,py=(w.scrollTop+cy-r.top)/z;z=nz;zp();w.scrollLeft=px*z-(cx-r.left);w.scrollTop=py*z-(cy-r.top)}
+function fit(){const w=$('#w');z=Math.max(.3,Math.min(1,w.clientWidth/W,w.clientHeight/H));zp();w.scrollLeft=w.scrollTop=0}
+function go(id){const a=PS[id];if(!a)return;const w=$('#w');w.scrollLeft=Math.max(0,(a[0]*DX+20+NW/2)*z-w.clientWidth/2);w.scrollTop=Math.max(0,(a[1]*DY+20+NH/2)*z-w.clientHeight/2)}
+function draw(){lay();const v=Object.values(PS);W=Math.max(...v.map(a=>a[0]))*DX+NW+60;H=Math.max(...v.map(a=>a[1]))*DY+NH+60;
+let s=`<svg width="${W}" height="${H}"><defs><marker id="ah" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><g stroke="currentColor" fill="none" stroke-width="1.6">`,h='';
+D.people.forEach(p=>{const[a,b]=PS[p.id],x=a*DX+20,y=b*DY+20;
+if(PS[p.p]){const[q,r]=PS[p.p],x0=q*DX+20+NW,y0=r*DY+20+NH/2,y1=y+NH/2,m=(x+x0)/2;s+=`<path d="M${x0} ${y0}C${m} ${y0} ${m} ${y1} ${x-1} ${y1}" marker-end="url(#ah)"/>`}
+h+=`<div class="n" data-i="${p.id}" style="left:${x}px;top:${y}px;width:${NW}px;height:${NH}px;${/^#?\w+$/.test(p.k||'')&&p.k?'border-left:5px solid '+(p.k[0]=='#'?p.k:'#'+p.k):''}" onclick="show('${p.id}')">${p.ph?`<img src="${p.ph}" alt="">`:''}<span>${esc(p.n)}<small>${esc(p.y)}</small></span></div>`});
+$('#c').innerHTML=s+'</g></svg>'+h;$('#c').style.width=W+'px';$('#c').style.height=H+'px';zp()}
+const w0=$('#w');let pd=0,pz=1;const di=e=>Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
+w0.addEventListener('touchstart',e=>{if(e.touches.length==2){pd=di(e);pz=z}},{passive:true});
+w0.addEventListener('touchmove',e=>{if(e.touches.length==2&&pd){e.preventDefault();sz(pz*di(e)/pd,(e.touches[0].clientX+e.touches[1].clientX)/2,(e.touches[0].clientY+e.touches[1].clientY)/2)}},{passive:false});
+w0.addEventListener('touchend',e=>{if(e.touches.length<2)pd=0});
+$('#q').oninput=e=>{const v=e.target.value.toLowerCase().trim(),p=v&&D.people.find(p=>p.n.toLowerCase().includes(v));if(!p)return;go(p.id);const n=document.querySelector(`[data-i="${p.id}"]`);n.classList.add('f');setTimeout(()=>n.classList.remove('f'),2500)};
 function cl(){$('#m').style.display='none'}
 $('#m').onclick=e=>{if(e.target.id=='m')cl()};
-$('#q').oninput=e=>{const v=e.target.value.toLowerCase().trim();if(!v)return;
-if(mob){const p=D.people.find(p=>p.n.toLowerCase().includes(v));if(!p)return;for(let a=P(p.p);a;a=P(a.p))op.add(a.id);$('#o').innerHTML=ol('');const r=document.querySelector(`[data-i="${p.id}"]`);if(r)r.scrollIntoView({block:'center'});return}
-const el=[...document.querySelectorAll('.n')].find(n=>n.textContent.toLowerCase().includes(v));if(el)el.scrollIntoView({block:'center',inline:'center'})};
-function show(id){cur=id;const p=P(id),f=(t,v)=>v?`<h4>${t}</h4><p>${esc(v).replace(/\n/g,'<br>')}</p>`:'',par=P(p.p);
-$('#m>div').innerHTML=`<button class="x" onclick="cl()">✕</button>${p.ph?`<img class="pt" src="${p.ph}">`:''}<h2>${esc(p.n)}</h2><div>${esc(p.y)} ${esc(p.pl)}</div>`+
+document.onkeydown=e=>{if(e.key=='Escape'){if($('#lb').style.display=='flex')$('#lb').style.display='none';else cl()}};
+function lb(s){$('#lb img').src=s;$('#lb').style.display='flex'}
+function show(id){const p=P(id);if(!p)return;cur=id;const f=(t,v)=>v&&v.trim()?`<h4>${t}</h4><p>${esc(v).replace(/\n/g,'<br>')}</p>`:'',par=P(p.p),g=p.g||[];
+const ln=(p.l||'').split('\n').filter(x=>x.trim()).map(x=>{const a=x.split('|'),u=(a[1]||a[0]).trim();return /^https?:\/\//i.test(u)?`<div><a href="${esc(u)}" target="_blank" rel="noopener">${esc(a[0].trim())}</a></div>`:''}).join('');
+$('#p').innerHTML=`<button class="x" onclick="cl()">✕</button><div class="hd">${p.ph?`<img src="${p.ph}" alt="" onclick="lb(this.src)">`:''}<div><h2>${esc(p.n)}</h2><div class="mu">${esc(p.y)}${p.pl?' · '+esc(p.pl):''}</div></div></div>`+
 f('Қысқаша',p.s)+f('Жұмысы, білімі',p.w)+f('Өмірбаяны',p.b)+f('Қызықты оқиға',p.st)+f('Ол туралы айтылған сөз',p.sy)+
-(p.g&&p.g.length?'<h4>Фото</h4><div class="g">'+p.g.map(g=>`<img src="${g}" onclick="this.classList.toggle('big')">`).join('')+'</div>':'')+
-(p.l?'<h4>Сілтемелер</h4>'+p.l.split('\n').filter(x=>x.trim()).map(x=>{const[t,u]=x.split('|');return`<div><a href="${esc((u||t).trim())}" target="_blank" rel="noopener">${esc(t.trim())}</a></div>`}).join(''):'')+
-'<h4>Туыстары</h4>'+(par?`<a class="c" onclick="show('${par.id}')">↑ ${esc(par.n)}</a>`:'')+K(id).map(k=>`<a class="c" onclick="show('${k.id}')">↓ ${esc(k.n)}</a>`).join('')+
-(adm?'<hr><button onclick="ed()">✎ Өңдеу</button>':'');$('#m').style.display='flex'}
-function ed(){const p=P(cur),i=(k,l)=>`<label>${l}<input data-k="${k}" value="${esc(p[k])}"></label>`,t=(k,l,r=3)=>`<label>${l}<textarea data-k="${k}" rows="${r}">${esc(p[k])}</textarea></label>`;
-$('#m>div').innerHTML=i('n','Аты-жөні')+i('y','Өмір жылдары (мыс. 1948–2019)')+i('pl','Туған жері')+t('s','Қысқаша')+t('w','Жұмысы, білімі')+t('b','Өмірбаяны',6)+t('st','Қызықты оқиға',6)+t('sy','Ол туралы айтылған сөз')+
-t('l','Сілтемелер (әр жолға: атауы | https://...) — видео, құжат','2')+
-`<label>Негізгі фото <input type="file" accept="image/*" onchange="ph(this,'ph',300)"></label><label>Галерея (бірнеше фото) <input type="file" accept="image/*" multiple onchange="ph(this,'g',900)"></label>
-<p style="margin-top:12px"><button onclick="ok()">💾 Сақтау</button> <button onclick="add(cur)">+ Бала қосу</button> <button onclick="P(cur).g=[];P(cur).ph='';this.textContent='Тазаланды'">Фотоларды тазалау</button> <button onclick="del()">🗑 Жою</button> <button onclick="show(cur)">Болдырмау</button></p>`}
-function ph(inp,k,m){[...inp.files].forEach(f=>{const r=new FileReader;r.onload=()=>{const im=new Image;im.onload=()=>{const s=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);
-const u=c.toDataURL('image/jpeg',.8),p=P(cur);k=='g'?(p.g=p.g||[]).push(u):p.ph=u;inp.insertAdjacentHTML('afterend',' ✓')};im.src=r.result};r.readAsDataURL(f)})}
-function ok(){const p=P(cur);document.querySelectorAll('[data-k]').forEach(e=>p[e.dataset.k]=e.value);save();draw();show(cur)}
-function add(pid){const n=prompt('Аты-жөні:');if(!n)return;const id='p'+Date.now();D.people.push({id,n,p:pid||'',y:''});save();draw();cur=id;$('#m').style.display='flex';ed()}
-function del(){if(!confirm('Балаларымен қоса жою керек пе?'))return;const rm=i=>{K(i).forEach(k=>rm(k.id));D.people=D.people.filter(p=>p.id!=i)};rm(cur);save();draw();cl()}
-function save(){D.t=Date.now();try{localStorage.sh=JSON.stringify(D)}catch(e){alert('Браузер жады толды. «⬇ Файл» немесе GitHub арқылы сақтаңыз')}}
-function html(){D.t=Date.now();return SRC.replace(/(<script id="d"[^>]*>)[\s\S]*?(<\/script>)/,(m,a,b)=>a+JSON.stringify(D).replace(/</g,'\\u003c')+b)}
-function dl(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html()],{type:'text/html'}));a.download='index.html';a.click()}
-async function gh(){let c=JSON.parse(localStorage.gh||'{}');
+(g.length?`<h4>Фото</h4><div class="gl">${g.map(u=>`<img src="${u}" alt="" onclick="lb(this.src)">`).join('')}</div>`:'')+(ln?'<h4>Сілтемелер</h4>'+ln:'')+
+'<h4>Туыстары</h4>'+(par?`<a class="c" onclick="show('${par.id}')">↑ ${esc(par.n)}</a>`:'')+K(id).map(k=>`<a class="c" onclick="show('${k.id}')">↓ ${esc(k.n)}</a>`).join('')+(adm?'<div class="row"><button onclick="ed()">✎ Өңдеу</button></div>':'');
+$('#p').scrollTop=0;$('#m').style.display='flex'}
+function ed(){E=JSON.parse(JSON.stringify(P(cur)));E.g=E.g||[];
+const i=(k,l)=>`<label class="fl">${l}<input data-k="${k}" value="${esc(E[k])}"></label>`,t=(k,l,r=3)=>`<label class="fl">${l}<textarea data-k="${k}" rows="${r}">${esc(E[k])}</textarea></label>`;
+$('#p').innerHTML=`<button class="x" onclick="show(cur)">✕</button><h3>${esc(E.n)}</h3>`+i('n','Аты-жөні')+i('y','Өмір жылдары (мыс. 1948–2019)')+i('pl','Туған жері')+t('s','Қысқаша')+t('w','Жұмысы, білімі')+t('b','Өмірбаяны',6)+t('st','Қызықты оқиға',6)+t('sy','Ол туралы айтылған сөз')+t('l','Сілтемелер (әр жолға: атауы | https://...)',2)+
+`<div id="pa"></div><div id="ps" class="mu"></div><div class="row"><button onclick="ok()">💾 Сақтау</button><button onclick="kid()">+ Бала қосу</button><button onclick="del()">🗑 Жою</button><button onclick="show(cur)">Болдырмау</button></div>`;ep();$('#p').scrollTop=0}
+function ep(){const a=$('#pa');if(!a)return;a.innerHTML=`<h4>Негізгі фото</h4><div class="row t">${E.ph?`<div class="th"><img src="${E.ph}" alt=""><b onclick="E.ph='';ep()">✕</b></div>`:''}<label class="bt">${E.ph?'Ауыстыру':'Таңдау'}<input type="file" accept="image/*" hidden onchange="ph(this,'ph')"></label></div>
+<h4>Галерея</h4><div class="gl">${E.g.map((u,j)=>`<div class="th"><img src="${u}" alt=""><b onclick="E.g.splice(${j},1);ep()">✕</b></div>`).join('')}</div><label class="bt">+ Фото қосу<input type="file" accept="image/*" multiple hidden onchange="ph(this,'g')"></label>`}
+const stx=t=>{const e=$('#ps');if(e)e.textContent=t};
+const rd=(f,m)=>new Promise((ok,no)=>{const u=URL.createObjectURL(f),im=new Image;im.onload=()=>{URL.revokeObjectURL(u);const s=Math.min(1,m/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*s);c.height=Math.round(im.naturalHeight*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.8))};im.onerror=()=>{URL.revokeObjectURL(u);no(f.name)};im.src=u});
+function ph(inp,k){const fs=[...inp.files];inp.value='';if(!fs.length)return;stx('⏳ Фото өңделуде…');
+fs.forEach(f=>Q=Q.then(()=>rd(f,k=='g'?900:480)).then(u=>{k=='g'?E.g.push(u):E.ph=u;ep()}).catch(n=>alert('Фото оқылмады: '+n+'. JPG немесе PNG қолданыңыз.')));Q=Q.then(()=>stx(''))}
+async function commit(){stx('⏳ Сақталуда…');await Q;document.querySelectorAll('[data-k]').forEach(e=>E[e.dataset.k]=e.value);const i=D.people.findIndex(p=>p.id==E.id);D.people[i]=E;save();draw()}
+async function ok(){await commit();show(cur)}
+async function kid(){await commit();add(cur)}
+function add(pid){const n=prompt('Аты-жөні:');if(!n||!n.trim())return;const id='p'+Date.now();D.people.push({id,n:n.trim(),p:pid||'',y:''});save();draw();cur=id;$('#m').style.display='flex';ed()}
+function del(){const c=i=>K(i).reduce((a,k)=>a+1+c(k.id),0),n=c(cur);if(!confirm(`«${P(cur).n}»${n?' және оның '+n+' ұрпағы':''} жойылсын ба?`))return;const rm=i=>{K(i).forEach(k=>rm(k.id));D.people=D.people.filter(x=>x.id!=i)};rm(cur);save();draw();cl()}
+function save(){D.t=Date.now();try{localStorage.sh=JSON.stringify(D)}catch(e){alert('Браузер жады толды: міндетті түрде «GitHub» немесе «⬇ Файл» арқылы сақтаңыз.')}}
+async function src(){try{if(/^https?:/.test(location.protocol)){const r=await fetch(location.href.split('#')[0].split('?')[0],{cache:'no-store'});if(r.ok){const t=await r.text();if(t.includes('<script id="d"'))return t}}}catch(e){}return SRC}
+async function html(){const t=await src();D.t=Date.now();return t.replace(/(<script id="d"[^>]*>)[\s\S]*?(<\/script>)/,(m,a,b)=>a+JSON.stringify(D).replace(/</g,'\\u003c')+b)}
+async function dl(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([await html()],{type:'text/html'}));a.download='index.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+async function gh(){let c={};try{c=JSON.parse(ls('gh')||'{}')}catch(e){}
 const r0=prompt('GitHub репозиторий (логин/репо):',c.r||'');if(!r0)return;c.r=r0.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/$/,'');
-if(!c.t){const t=prompt('Token (Contents: Read and write):','');if(!t)return;c.t=t.trim()}
-const u=`https://api.github.com/repos/${c.r}/contents/index.html`,H={Authorization:'Bearer '+c.t,Accept:'application/vnd.github+json'};
-try{const g=await fetch(u,{headers:H});if(!g.ok){delete localStorage.gh;return alert('Қате '+g.status+(g.status==401?': токен қате немесе мерзімі өткен':g.status==404?': репозиторий атауы қате немесе токенде бұл репоға рұқсат жоқ':': токенде Contents: Read and write құқығы жоқ')+'. Сақталған деректер өшірілді, «GitHub» батырмасын қайта басыңыз.')}
-const sha=(await g.json()).sha,b=new TextEncoder().encode(html());let s='';for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode.apply(null,b.subarray(i,i+8192));
-const r=await fetch(u,{method:'PUT',headers:H,body:JSON.stringify({message:'Шежіре жаңартылды',content:btoa(s),sha})});
-if(r.ok){localStorage.gh=JSON.stringify(c);alert('Сақталды ✓ Сайт 1–2 минутта жаңарады')}else{delete localStorage.gh;alert('Қате '+r.status+'. Токен құқығын тексеріңіз, деректер өшірілді.')}}catch(e){alert('Қате: '+e)}}
-let mob=innerWidth<700;const op=new Set();
-function init(){D.people.filter(p=>!P(p.p)).forEach(r=>{let p=r;for(;;){op.add(p.id);const k=K(p.id);if(k.length!=1)break;p=k[0]}})}
-function ol(i){return K(i).map(p=>{const k=K(p.id),o=op.has(p.id);return`<div class="r" data-i="${p.id}" style="${p.k?'border-left:5px solid '+p.k:''}">${k.length?`<button class="t" onclick="tg('${p.id}')">${o?'▾':'▸'}</button>`:''}${p.ph?`<img src="${p.ph}">`:''}<b onclick="show('${p.id}')">${esc(p.n)} <small>${esc(p.y)}</small></b>${k.length?`<small>${k.length}</small>`:''}</div>${k.length&&o?`<div class="kids">${ol(p.id)}</div>`:''}`}).join('')}
-function tg(i){op.has(i)?op.delete(i):op.add(i);$('#o').innerHTML=ol('')}
-function vw(){mob=!mob;document.body.classList.toggle('mob',mob)}
-document.body.classList.toggle('mob',mob);init();
-draw();
+if(!c.t){const t=prompt('Token (Contents: Read and write):','');if(!t)return;c.t=t.replace(/[^\x21-\x7E]/g,'')}
+const u=`https://api.github.com/repos/${c.r}/contents/index.html`,Hd={Authorization:'Bearer '+c.t,Accept:'application/vnd.github+json'},
+bad=s=>{if(s==401||s==403||s==404)try{delete localStorage.gh}catch(e){}alert('Қате '+s+(s==401?': токен қате немесе мерзімі өткен':s==403?': токенде Contents: Read and write құқығы жоқ':s==404?': репозиторий атауы қате немесе токенде рұқсат жоқ':': қайта басып көріңіз')+'. Қажет болса деректер өшірілді, «GitHub» батырмасын қайта басыңыз.')};let sp='1/3';
+try{const g=await fetch(u,{headers:Hd});if(!g.ok)return bad(g.status);const sha=(await g.json()).sha;
+sp='2/3';const rw=await fetch(u,{headers:{...Hd,Accept:'application/vnd.github.raw+json'}}),m=rw.ok&&(await rw.text()).match(/"t":(\d+),"people"/);
+if(m&&+m[1]>T0&&!confirm('Сайтта жаңарақ нұсқа бар (басқа құрылғыдан өзгертілген). Жалғастырсаңыз, сол өзгерістер жоғалады. Жалғастыру керек пе?'))return;
+sp='3/3';const b=new TextEncoder().encode(await html());let s='';for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode.apply(null,b.subarray(i,i+8192));
+const r=await fetch(u,{method:'PUT',headers:Hd,body:JSON.stringify({message:'Шежіре жаңартылды',content:btoa(s),sha})});
+if(r.ok){try{localStorage.gh=JSON.stringify(c)}catch(e){}T0=D.t;alert('Сақталды ✓ ('+Math.round(b.length/1024)+' КБ). Сайт 1–10 минутта жаңарады.')}else bad(r.status)}
+catch(e){alert('Желі қатесі, қадам '+sp+': '+e+'\napi.github.com ашылмай тұр. Желіні ауыстырып, VPN/Private Relay-ді өшіріп көріңіз.')}}
+sync();$('h1').textContent=D.title||'Шежіре';draw();{let n=D.people.find(p=>!P(p.p));while(n&&K(n.id).length==1)n=K(n.id)[0];if(n)go(n.id)}
 </script></body></html>
